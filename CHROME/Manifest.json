@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Microsoft Force English",
+  "version": "1.0",
+  "description": "Chrome extension to disable bad AI translation in Microsoft-domain websites",
+  "content_scripts": [
+    {
+      "matches": ["*://*.microsoft.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}
